@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio Personal</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="container">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio" class="section fade-in">
+      <div class="container">
+        <div class="presentacion">
+          <div class="foto-perfil">
+            <img src="./media/fotoperfil.png" alt="Foto de perfil" />
+          </div>
+          <div class="info-perfil">
+            <h1>Juan Ramirez</h1>
+            <h2>Estudiante de programación</h2>
+            <p>Soy un apasionado estudiante de programación y el hardware.</p>
+            <div class="redes-sociales">
+              <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+              <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <h2 class="section-title fade-in">Proyectos Destacados</h2>
+        <div class="proyectos-grid">
+          <!-- Proyecto 1 -->
+          <div class="proyecto-card fade-in">
+            <div class="proyecto-img">
+              <img src="./media/cintiamuros.png" alt="Proyecto 1" />
+            </div>
+            <div class="proyecto-info">
+              <h3>Cintia Muros Fotografía</h3>
+              <p>Web creada sin plantillas por el grupo Zenin. Diseño minimalista, limpio y responsivo.</p>
+              <div class="proyecto-tecnologias"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="proyecto-links">
+                <a href="https://github.com/FranciscoFernandezz/CintiaMurosFotografia" class="btn-proyecto"><i class="fab fa-github"></i> Código</a>
+                <a href="https://cintiamuros.com" class="btn-proyecto"><i class="fas fa-external-link-alt"></i> Link</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyecto 2: PomodoroApp -->
+          <div class="proyecto-card fade-in">
+            <div class="proyecto-img">
+              <img src="./media/pomodoropreview.jpg" alt="Proyecto 2" />
+            </div>
+            <div class="proyecto-info">
+              <h3>PomodoroApp</h3>
+              <p>App para aplicar la técnica de estudio Pomodoro en móvil.</p>
+              <div class="proyecto-tecnologias"><span>JavaScript</span><span>React Native</span></div>
+              <div class="proyecto-links">
+                <a href="https://github.com/juanramirez-git/pomodoro" class="btn-proyecto"><i class="fab fa-github"></i> Código</a>
+                <a href="javascript:void(0);" id="btn-demo-pomodoro" class="btn-proyecto"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Popup Pomodoro -->
+          <div id="demoPopupPomodoro" class="popup">
+            <div class="popup-content">
+              <span class="close-popup">&times;</span>
+              <h3>PomodoroApp Demo</h3>
+              <div class="popup-image">
+                <img src="./media/qrfinalajadsmakdd.png" alt="Demo QR Pomodoro" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Proyecto 3: NasApp -->
+          <div class="proyecto-card fade-in">
+            <div class="proyecto-img">
+              <img src="./media/nasapreview.jpg" alt="Proyecto 3" />
+            </div>
+            <div class="proyecto-info">
+              <h3>NasApp</h3>
+              <p>App que consume la API de la NASA y permite buscar por fecha.</p>
+              <div class="proyecto-tecnologias"><span>JavaScript</span><span>React Native</span></div>
+              <div class="proyecto-links">
+                <a href="https://github.com/juanramirez-git/nasaapp" class="btn-proyecto"><i class="fab fa-github"></i> Código</a>
+                <a href="javascript:void(0);" id="btn-demo-nasapp" class="btn-proyecto"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Popup NasApp -->
+          <div id="demoPopupNasapp" class="popup">
+            <div class="popup-content">
+              <span class="close-popup">&times;</span>
+              <h3>NasApp Demo</h3>
+              <div class="popup-image">
+                <img src="./media/qrnasaapod.jpg" alt="Demo QR NasApp" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Mis Habilidades</h2>
+        <div class="habilidades-container">
+          <!-- Habilidades con data-width -->
+          <div class="habilidad"><div class="habilidad-info"><span>HTML</span><span>80%</span></div><div class="barra-progreso"><div class="progreso" data-width="90"></div></div></div>
+          <div class="habilidad"><div class="habilidad-info"><span>CSS</span><span>100%</span></div><div class="barra-progreso"><div class="progreso" data-width="85"></div></div></div>
+          <div class="habilidad"><div class="habilidad-info"><span>JavaScript</span><span>80%</span></div><div class="barra-progreso"><div class="progreso" data-width="80"></div></div></div>
+          <div class="habilidad"><div class="habilidad-info"><span>React</span><span>88%</span></div><div class="barra-progreso"><div class="progreso" data-width="75"></div></div></div>
+          <div class="habilidad"><div class="habilidad-info"><span>Node.js</span><span>30%</span></div><div class="barra-progreso"><div class="progreso" data-width="70"></div></div></div>
+        </div>
+
+        <div class="tecnologias-iconos">
+          <div class="tecnologia"><i class="fab fa-html5"></i><span>HTML5</span></div>
+          <div class="tecnologia"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+          <div class="tecnologia"><i class="fab fa-js"></i><span>JavaScript</span></div>
+          <div class="tecnologia"><i class="fab fa-react"></i><span>React</span></div>
+          <div class="tecnologia"><i class="fab fa-node-js"></i><span>Node.js</span></div>
+          <div class="tecnologia"><i class="fab fa-git-alt"></i><span>Git</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <div class="contacto-container">
+          <div class="contacto-info">
+            <div class="contacto-item"><i class="fas fa-envelope"></i><p>juanramirez@epet12smandes.edu.ar</p></div>
+            <div class="contacto-item"><i class="fas fa-phone"></i><p>+54 9 2944 200-933</p></div>
+            <div class="contacto-item"><i class="fas fa-map-marker-alt"></i><p>San Martín de los Andes, Argentina</p></div>
+          </div>
+          <form id="formulario-contacto" class="formulario-contacto">
+            <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" required /></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required /></div>
+            <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="5" required></textarea></div>
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer><div class="container"><p>&copy; 2025 Mi Portafolio. Todos los derechos reservados.</p></div></footer>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
